@@ -1,0 +1,8 @@
+{
+  "type": "https://eips.ethereum.org/EIPS/eip-8004#registration-v1",
+  "name": "METIQ Agent Treasury",
+  "description": "Guardrailed treasury agent for METIQ: quotes USD₮ to cNGN on Textile FX, enforces a floor rate, spend cap and recipient allowlist, converts on Celo mainnet only with the owner wallet signature, pays a named external recipient in cNGN, and returns a receipt.",
+  "services": [],
+  "x402Support": false,
+  "active": true
+}

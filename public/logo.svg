@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="METIQ Agent Treasury logo">
+  <rect width="512" height="512" rx="112" fill="#101828"/>
+  <path d="M116 356V156l88 112 52-68 52 68 88-112v200" fill="none" stroke="#32d583" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="396" cy="356" r="34" fill="#fdb022"/>
+</svg>
