@@ -12,7 +12,7 @@ const SPENT_KEY = 'metiq-agent-treasury-spent-usdt-atomic'
 
 export default function App() {
   const [account, setAccount] = useState<Address | null>(null)
-  const [amount, setAmount] = useState('5')
+  const [amount, setAmount] = useState('1')
   const [floorRate, setFloorRate] = useState('1400')
   const [cap, setCap] = useState('20')
   const [spentAtomic, setSpentAtomic] = useState(() => localStorage.getItem(SPENT_KEY) ?? '0')
